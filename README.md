@@ -43,3 +43,4 @@ Built on Day 17 of my web development journey (and Day 6 of JavaScript learning)
 
 ## 📸 Demo
 
+https://sortingfruits.netlify.app/
